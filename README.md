@@ -29,3 +29,12 @@ This revision replaces the earlier reconstructed Mveli SVG logo assets with PNG 
 It also adds authentic MyRaceTime product branding and current application screenshots supplied by the product owner.
 
 The approved Mveli logo should not be reconstructed from generic text for production use. A final outlined vector master can be commissioned separately.
+
+## Layout refinement
+
+This revision reduces the visual weight of MyRaceTime on the Mveli corporate site:
+- compact MyRaceTime logo sizing
+- normalized application preview cards
+- consistent device-style crops
+- reduced homepage product-card height
+- preserved Mveli as the dominant corporate brand
