@@ -20,3 +20,12 @@ When moving `mveli.ng` to Cloudflare DNS, preserve all active Zoho Mail records,
 ## Security
 
 Do not commit passwords, API keys, tokens, mail credentials or other secrets to this public repository.
+
+
+## Brand correction update
+
+This revision replaces the earlier reconstructed Mveli SVG logo assets with PNG artwork taken directly from the approved Mveli visual reference and replaces the favicon/app mark accordingly.
+
+It also adds authentic MyRaceTime product branding and current application screenshots supplied by the product owner.
+
+The approved Mveli logo should not be reconstructed from generic text for production use. A final outlined vector master can be commissioned separately.
