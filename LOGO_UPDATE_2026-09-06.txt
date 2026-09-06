@@ -1,0 +1,11 @@
+Mveli website logo update — 2026-09-06
+
+Replaced prior rendered Mveli logo/mark assets with the supplied official artwork:
+- assets/mveli-logo-primary.png  <- LOGO1.png
+- assets/mveli-logo-reversed.png <- LOGO3.png
+- assets/mveli-mark.png          <- mlogo3.png
+
+Header/footer now use the official reversed logo.
+Favicons/app icons were regenerated from the supplied official mark.
+Old Mveli logo/mark render variants were removed to prevent accidental reuse.
+MyRaceTime product screenshots/assets were not changed.
